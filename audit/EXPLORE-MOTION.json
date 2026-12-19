@@ -1,0 +1,7 @@
+{
+ "label": "EXPLORATORY, chosen after H4 was read",
+ "runs": 103,
+ "spearman_rho_phase_excess_vs_mean_fd": 0.2162,
+ "perm_p_two_sided": 0.0286,
+ "mean_fd_mm_median": 0.0809
+}

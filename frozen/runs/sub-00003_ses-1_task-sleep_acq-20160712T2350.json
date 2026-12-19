@@ -1,0 +1,37 @@
+{
+ "run": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160712T2350",
+ "nvol": 345,
+ "shape_xyz": [
+  96,
+  72,
+  50
+ ],
+ "n_triggers": 330,
+ "eeg_points": 294280,
+ "score_epochs": 39,
+ "conds": [
+  "true",
+  "shift+30",
+  "shift+60",
+  "shift+90",
+  "shift-30",
+  "shift-60",
+  "shift-90",
+  "lag-4"
+ ],
+ "offsets_s": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  1.75,
+  2.0,
+  2.25,
+  2.5,
+  2.75
+ ],
+ "dropped": "trigger count 330 vs volumes 345"
+}

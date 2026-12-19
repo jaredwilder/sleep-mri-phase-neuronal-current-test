@@ -1,0 +1,51 @@
+{
+ "run": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0220",
+ "nvol": 303,
+ "shape_xyz": [
+  96,
+  72,
+  50
+ ],
+ "n_triggers": 304,
+ "eeg_points": 262040,
+ "score_epochs": 34,
+ "conds": [
+  "true",
+  "shift+30",
+  "shift+60",
+  "shift+90",
+  "shift-30",
+  "shift-60",
+  "shift-90",
+  "lag-4"
+ ],
+ "offsets_s": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5,
+  1.75,
+  2.0,
+  2.25,
+  2.5,
+  2.75
+ ],
+ "valid_volumes": {
+  "sleep": 0,
+  "wake": 10
+ },
+ "sleep": {
+  "brain_phase": null,
+  "brain_mag": null,
+  "out_phase": null
+ },
+ "wake": {
+  "brain_phase": null,
+  "brain_mag": null,
+  "out_phase": null
+ },
+ "method_sha256": "acecede816091e3236a97eaf614edbde0242b5d4d01c389ec9a7738a188b4286"
+}

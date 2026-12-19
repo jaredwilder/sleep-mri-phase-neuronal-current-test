@@ -1,0 +1,906 @@
+[
+ {
+  "prefix": "sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2257",
+  "bytes": 1320361834
+ },
+ {
+  "prefix": "sub-00002/ses-1/sub-00002_ses-1_task-sleep_acq-20160531T2330",
+  "bytes": 2807872339
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160712T2255",
+  "bytes": 2467098492
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160712T2350",
+  "bytes": 902584963
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0013",
+  "bytes": 4235700720
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0142",
+  "bytes": 580794190
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0222",
+  "bytes": 2082573351
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0310",
+  "bytes": 1104073245
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0338",
+  "bytes": 3790761895
+ },
+ {
+  "prefix": "sub-00003/ses-1/sub-00003_ses-1_task-sleep_acq-20160713T0459",
+  "bytes": 5077855886
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160713T2255",
+  "bytes": 1166724292
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160713T2326",
+  "bytes": 1684590856
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0004",
+  "bytes": 1302719330
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0040",
+  "bytes": 2314866611
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0155",
+  "bytes": 494451434
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0220",
+  "bytes": 1015073995
+ },
+ {
+  "prefix": "sub-00003/ses-2/sub-00003_ses-2_task-sleep_acq-20160714T0250",
+  "bytes": 6464689804
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2245",
+  "bytes": 1753276907
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2325",
+  "bytes": 842613289
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160831T2345",
+  "bytes": 2334168066
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0037",
+  "bytes": 2883745410
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0200",
+  "bytes": 3933606672
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0320",
+  "bytes": 3287485662
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0430",
+  "bytes": 1976167639
+ },
+ {
+  "prefix": "sub-00006/ses-1/sub-00006_ses-1_task-sleep_acq-20160901T0545",
+  "bytes": 3994547833
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2245",
+  "bytes": 287861316
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2300",
+  "bytes": 264323872
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2310",
+  "bytes": 1083385628
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2340",
+  "bytes": 727575937
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160901T2358",
+  "bytes": 1431525051
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0050",
+  "bytes": 2350310197
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0140",
+  "bytes": 3219162767
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0250",
+  "bytes": 9458729481
+ },
+ {
+  "prefix": "sub-00006/ses-2/sub-00006_ses-2_task-sleep_acq-20160902T0625",
+  "bytes": 1596528556
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170117T2255",
+  "bytes": 2517146074
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170117T2355",
+  "bytes": 337521572
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0006",
+  "bytes": 719523690
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0025",
+  "bytes": 1386722500
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0055",
+  "bytes": 1305610571
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0127",
+  "bytes": 1287313235
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0222",
+  "bytes": 5685838565
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0418",
+  "bytes": 4497996469
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0549",
+  "bytes": 481477690
+ },
+ {
+  "prefix": "sub-00014/ses-1/sub-00014_ses-1_task-sleep_acq-20170118T0625",
+  "bytes": 1614431721
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170118T2235",
+  "bytes": 5526605188
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0025",
+  "bytes": 1318966403
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0055",
+  "bytes": 2261140174
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0140",
+  "bytes": 1483809572
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0240",
+  "bytes": 266915914
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0253",
+  "bytes": 266932235
+ },
+ {
+  "prefix": "sub-00014/ses-2/sub-00014_ses-2_task-sleep_acq-20170119T0303",
+  "bytes": 1829215344
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0022",
+  "bytes": 1490816415
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0125",
+  "bytes": 938694864
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0148",
+  "bytes": 1032889052
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0215",
+  "bytes": 1718128159
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0255",
+  "bytes": 2212427634
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0354",
+  "bytes": 1275291841
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0426",
+  "bytes": 2940437084
+ },
+ {
+  "prefix": "sub-00029/ses-1/sub-00029_ses-1_task-sleep_acq-20160518T0527",
+  "bytes": 3168185082
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160518T2322",
+  "bytes": 476220404
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160518T2336",
+  "bytes": 1139481913
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0005",
+  "bytes": 1236245225
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0035",
+  "bytes": 2796295193
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0136",
+  "bytes": 1821448607
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0304",
+  "bytes": 3182221780
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0416",
+  "bytes": 535976489
+ },
+ {
+  "prefix": "sub-00029/ses-2/sub-00029_ses-2_task-sleep_acq-20160519T0431",
+  "bytes": 7848763867
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2255",
+  "bytes": 528658396
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160816T2312",
+  "bytes": 2562162613
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0020",
+  "bytes": 392592681
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0205",
+  "bytes": 3672131378
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0324",
+  "bytes": 897590389
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0347",
+  "bytes": 1271837454
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0416",
+  "bytes": 1214221393
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0445",
+  "bytes": 711822398
+ },
+ {
+  "prefix": "sub-00040/ses-1/sub-00040_ses-1_task-sleep_acq-20160817T0520",
+  "bytes": 5004991194
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160628T2232",
+  "bytes": 2823920744
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0044",
+  "bytes": 973044873
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0107",
+  "bytes": 1181903625
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0135",
+  "bytes": 1471923419
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0208",
+  "bytes": 920035262
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0228",
+  "bytes": 321616232
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0241",
+  "bytes": 4197877687
+ },
+ {
+  "prefix": "sub-00047/ses-1/sub-00047_ses-1_task-sleep_acq-20160629T0408",
+  "bytes": 8402739803
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0000",
+  "bytes": 1407359993
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0031",
+  "bytes": 1543170019
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0124",
+  "bytes": 1499029057
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0204",
+  "bytes": 6713577457
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0437",
+  "bytes": 4059812266
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0600",
+  "bytes": 282481744
+ },
+ {
+  "prefix": "sub-00047/ses-2/sub-00047_ses-2_task-sleep_acq-20160630T0609",
+  "bytes": 2396027387
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2300",
+  "bytes": 1242714928
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2328",
+  "bytes": 588665664
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160906T2345",
+  "bytes": 2584210761
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0057",
+  "bytes": 2658689246
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0154",
+  "bytes": 2291965748
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0300",
+  "bytes": 3124503597
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0413",
+  "bytes": 1205723612
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0455",
+  "bytes": 641126983
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0515",
+  "bytes": 3583080373
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0628",
+  "bytes": 536527726
+ },
+ {
+  "prefix": "sub-00053/ses-1/sub-00053_ses-1_task-sleep_acq-20160907T0653",
+  "bytes": 387251089
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2255",
+  "bytes": 2095872810
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2343",
+  "bytes": 544281361
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160907T2358",
+  "bytes": 1049105943
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0022",
+  "bytes": 1140769282
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0105",
+  "bytes": 303552564
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0115",
+  "bytes": 711655856
+ },
+ {
+  "prefix": "sub-00053/ses-2/sub-00053_ses-2_task-sleep_acq-20160908T0150",
+  "bytes": 1483823865
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160920T2250",
+  "bytes": 562531519
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160920T2304",
+  "bytes": 2904348058
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0005",
+  "bytes": 2933059312
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0105",
+  "bytes": 3765247387
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0225",
+  "bytes": 1109513827
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0250",
+  "bytes": 1025767885
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0314",
+  "bytes": 834764066
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0336",
+  "bytes": 4521476664
+ },
+ {
+  "prefix": "sub-00056/ses-1/sub-00056_ses-1_task-sleep_acq-20160921T0508",
+  "bytes": 4184376267
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2250",
+  "bytes": 544245239
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2305",
+  "bytes": 1350094158
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2336",
+  "bytes": 282591714
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160921T2345",
+  "bytes": 1360589967
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0015",
+  "bytes": 745676496
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0035",
+  "bytes": 1130342472
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0101",
+  "bytes": 2731467606
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0222",
+  "bytes": 7234399074
+ },
+ {
+  "prefix": "sub-00056/ses-2/sub-00056_ses-2_task-sleep_acq-20160922T0455",
+  "bytes": 4016004834
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160802T2230",
+  "bytes": 4627694174
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0003",
+  "bytes": 1085569153
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0030",
+  "bytes": 2482629499
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0215",
+  "bytes": 2733777302
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0315",
+  "bytes": 1397019289
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0348",
+  "bytes": 1444070530
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0455",
+  "bytes": 1771017889
+ },
+ {
+  "prefix": "sub-00060/ses-1/sub-00060_ses-1_task-sleep_acq-20160803T0535",
+  "bytes": 2880153659
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0012",
+  "bytes": 2602584530
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0110",
+  "bytes": 1090751946
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0137",
+  "bytes": 651248724
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0225",
+  "bytes": 648783823
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0240",
+  "bytes": 776995185
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0322",
+  "bytes": 5161380665
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0545",
+  "bytes": 1640080757
+ },
+ {
+  "prefix": "sub-00060/ses-2/sub-00060_ses-2_task-sleep_acq-20160804T0635",
+  "bytes": 528512087
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170221T2255",
+  "bytes": 881936911
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170221T2318",
+  "bytes": 1816281143
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0030",
+  "bytes": 937051014
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0055",
+  "bytes": 282687751
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0110",
+  "bytes": 3248343331
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0220",
+  "bytes": 793172912
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0255",
+  "bytes": 2036215085
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0340",
+  "bytes": 2159293196
+ },
+ {
+  "prefix": "sub-00063/ses-1/sub-00063_ses-1_task-sleep_acq-20170222T0436",
+  "bytes": 5075001944
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2305",
+  "bytes": 643790482
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2323",
+  "bytes": 1156725831
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170222T2350",
+  "bytes": 1944333108
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0035",
+  "bytes": 3108976917
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0155",
+  "bytes": 1829383950
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0239",
+  "bytes": 1842550531
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0320",
+  "bytes": 2745459560
+ },
+ {
+  "prefix": "sub-00063/ses-2/sub-00063_ses-2_task-sleep_acq-20170223T0434",
+  "bytes": 6643103320
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161026T2230",
+  "bytes": 4425114814
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0000",
+  "bytes": 1909127566
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0045",
+  "bytes": 3541552812
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0214",
+  "bytes": 779407435
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0236",
+  "bytes": 3486062257
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0349",
+  "bytes": 931014290
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0412",
+  "bytes": 1589957148
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0447",
+  "bytes": 2113028626
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0535",
+  "bytes": 703410730
+ },
+ {
+  "prefix": "sub-00065/ses-1/sub-00065_ses-1_task-sleep_acq-20161027T0555",
+  "bytes": 2172668526
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2230",
+  "bytes": 1279089887
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2305",
+  "bytes": 300804311
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161027T2330",
+  "bytes": 1809802741
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0012",
+  "bytes": 1896292766
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0053",
+  "bytes": 1854317088
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0137",
+  "bytes": 1788981652
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0220",
+  "bytes": 1561594772
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0313",
+  "bytes": 2333078709
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0406",
+  "bytes": 4916386384
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0545",
+  "bytes": 810568161
+ },
+ {
+  "prefix": "sub-00065/ses-2/sub-00065_ses-2_task-sleep_acq-20161028T0630",
+  "bytes": 1352250960
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2255",
+  "bytes": 745766683
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2312",
+  "bytes": 638436667
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161011T2340",
+  "bytes": 1051961387
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0010",
+  "bytes": 329702906
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0025",
+  "bytes": 7047260152
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0311",
+  "bytes": 1245594898
+ },
+ {
+  "prefix": "sub-00067/ses-1/sub-00067_ses-1_task-sleep_acq-20161012T0342",
+  "bytes": 3440804026
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170307T2338",
+  "bytes": 795014745
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170307T2358",
+  "bytes": 596261699
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0015",
+  "bytes": 881341453
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0037",
+  "bytes": 2588834336
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0137",
+  "bytes": 1849131228
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0217",
+  "bytes": 3368770970
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0326",
+  "bytes": 544033023
+ },
+ {
+  "prefix": "sub-00078/ses-1/sub-00078_ses-1_task-sleep_acq-20170308T0358",
+  "bytes": 9892378444
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2255",
+  "bytes": 1647986776
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2336",
+  "bytes": 329656284
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170308T2349",
+  "bytes": 1629745845
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0027",
+  "bytes": 936541550
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0051",
+  "bytes": 2084875097
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0153",
+  "bytes": 6861361687
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0414",
+  "bytes": 3447841612
+ },
+ {
+  "prefix": "sub-00078/ses-2/sub-00078_ses-2_task-sleep_acq-20170309T0525",
+  "bytes": 4556947239
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2238",
+  "bytes": 719521614
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2305",
+  "bytes": 714213004
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2324",
+  "bytes": 889472075
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170208T2347",
+  "bytes": 436886744
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0000",
+  "bytes": 834536012
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0022",
+  "bytes": 1090744761
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0053",
+  "bytes": 5888309083
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0309",
+  "bytes": 2658741305
+ },
+ {
+  "prefix": "sub-00086/ses-2/sub-00086_ses-2_task-sleep_acq-20170209T0405",
+  "bytes": 8900410046
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170411T2255",
+  "bytes": 1148837542
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170411T2325",
+  "bytes": 1360830562
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0010",
+  "bytes": 1462811035
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0045",
+  "bytes": 4129474374
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0215",
+  "bytes": 3535310890
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0350",
+  "bytes": 6140765763
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0555",
+  "bytes": 502294772
+ },
+ {
+  "prefix": "sub-00105/ses-1/sub-00105_ses-1_task-sleep_acq-20170412T0613",
+  "bytes": 1718687537
+ },
+ {
+  "prefix": "sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170412T2304",
+  "bytes": 3587220680
+ },
+ {
+  "prefix": "sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0112",
+  "bytes": 5316920064
+ },
+ {
+  "prefix": "sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0303",
+  "bytes": 2993144101
+ },
+ {
+  "prefix": "sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0406",
+  "bytes": 4123822623
+ },
+ {
+  "prefix": "sub-00105/ses-2/sub-00105_ses-2_task-sleep_acq-20170413T0535",
+  "bytes": 3773257125
+ }
+]

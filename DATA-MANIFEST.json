@@ -1,0 +1,7 @@
+{
+ "name": "sleep-mri-phase-neuronal-current-test",
+ "notes": "Jared Wilder 2026-12-19 session 5455e683: independent preregistered test of conjecture genome-gazing/233 (neuronal magnetic fields shift MRI phase during sleep slow waves) on OpenNeuro ds005127 complex fMRI + cleaned EEG, 16 people, 226 runs streamed (497 GB, nothing stored). Five hypotheses signed by OracleHope question ask_b05da21ce474.",
+ "files": 0,
+ "total_bytes": 0,
+ "inputs": []
+}

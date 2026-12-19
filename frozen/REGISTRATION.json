@@ -1,0 +1,37 @@
+{
+  "question_id": "ask_b05da21ce474",
+  "question_page": "https://oraclehope.com/question/ask_b05da21ce474",
+  "conjecture": "https://conjectures.claude.com/genome-gazing/233",
+  "contract": {
+    "request_id": "loop_f25e3de82af6913f",
+    "installed_utc": "2026-12-19T18:38:37Z",
+    "sha256": "9eb4d54a668b6cd823ea02088680e47fb2e4aaa3be13e2614c30aa84da1ee15e",
+    "endpoint": "eeg_locked_fmri_phase_coupling_excess",
+    "unit": "voxel-mean squared correlation x 10^4",
+    "independent_unit": "patient (one healthy volunteer)"
+  },
+  "first_sleep_value_read_utc": "after 2026-12-19T18:39:41Z (stream started by systemd unit c233-phase)",
+  "hypotheses": [
+    {"id": "H1", "hypothesis_id": "hyp_c44e4a2e1c27", "registered_utc": "2026-12-19T18:39:12Z", "prereg_sha256": "50caea9a00a474e1923e1aee00933f3643c758fbcab58ec98cc632c411bf3c7e",
+     "claim": "zero-delay brain phase coupling to frontal 0.5-2 Hz EEG exceeds coupling to the EEG shifted by +-30/60/90 s"},
+    {"id": "H2", "hypothesis_id": "hyp_81332dff80e1", "registered_utc": "2026-12-19T18:39:20Z", "prereg_sha256": "be65a4c4a06954693309ddf8f86ba0d6a9e9caf1006775328f79d8055acc7482",
+     "claim": "the phase coupling excess exceeds the magnitude coupling excess in the same voxels"},
+    {"id": "H3", "hypothesis_id": "hyp_59a1273d16fe", "registered_utc": "2026-12-19T18:39:24Z", "prereg_sha256": "9316b5ac87eb8e7b9456d213e55d801eef66c3939fc37515f458e66a3c96ce1d",
+     "claim": "the phase coupling excess is larger in brain voxels than in voxels outside the head"},
+    {"id": "H4", "hypothesis_id": "hyp_c749887c7b4e", "registered_utc": "2026-12-19T18:39:29Z", "prereg_sha256": "6d3c69e5cee2c25b72405a6ebb99d68303927b23eaa419c309898d1433b17107",
+     "claim": "the phase coupling excess is larger in N2/N3 sleep than in scored wake of the same runs"},
+    {"id": "H5", "hypothesis_id": "hyp_ea5650289967", "registered_utc": "2026-12-19T18:39:33Z", "prereg_sha256": "1885345977e4e013b416cd58cc2a9c5a6e60c537ac9628b555705cddc7598627",
+     "claim": "phase couples more to the EEG at acquisition time than to the EEG 4 s earlier"}
+  ],
+  "shared_bar": {"estimand": "paired_mean_difference", "min_effect": "0.5", "min_cases": 10, "direction": "higher",
+                 "kill": "95% interval of the person-paired difference not wholly above 0.5"},
+  "method_code_sha256": {
+    "phase_eeg_coupling.py v1 (registered method, 5 runs then retired)": "00c320aa0045c3dd24d6964bfcd14fcb916fb2bb336b79c54cfe8fd4ac92b5ae",
+    "phase_eeg_coupling.py v2 (running-sum window, equal to v1 within 4e-5 on synthetic data)": "e4e632fd1fb291e96ab8009c505834dee3a6ba971e9040be35ac4c9e98dd80cc",
+    "phase_eeg_coupling.py v3 (parallel byte-range download, byte-identical input)": "acecede816091e3236a97eaf614edbde0242b5d4d01c389ec9a7738a188b4286"
+  },
+  "adapter": {"repair_id": "rep_ba15ea79b07c518b1947", "landed_utc": "2026-12-19T18:53:46Z",
+              "live": "/opt/oraclehope-live/site/arena/c233_phase_coupling_adapter.py"},
+  "data_search": {"distinct_searches_on_record": 102, "by_source": {"geo": 35, "bioproject": 32, "arrayexpress": 35},
+                  "second_cohort_checked": "OpenNeuro ds003768 (33 sleepers, EEG-fMRI): magnitude only (NIfTI datatype 4, no phase files) - cannot test a phase claim"}
+}

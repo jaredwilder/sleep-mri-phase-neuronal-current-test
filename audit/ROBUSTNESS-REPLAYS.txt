@@ -1,0 +1,133 @@
+== full table ==
+H1  n=15  mean diff    52.613  95% [   34.825,    71.788]  clears the bar (lower bound vs 0.5)  persons up 15/15  data_sha256 28b2516f0812e7ee
+H2  n=15  mean diff    27.330  95% [   16.989,    38.513]  clears the bar (lower bound vs 0.5)  persons up 14/15  data_sha256 17aaa7ece51558d2
+H3  n=15  mean diff    49.539  95% [   32.743,    67.779]  clears the bar (lower bound vs 0.5)  persons up 15/15  data_sha256 08c95f6587fb7818
+H4  n=15  mean diff  -447.724  95% [ -556.315,  -345.953]  does not clear the bar (lower bound vs 0.5)  persons up 0/15  data_sha256 77c7a750b8bd7f69
+H5  n=15  mean diff    23.991  95% [   10.919,    39.653]  clears the bar (lower bound vs 0.5)  persons up 13/15  data_sha256 88fd73aedbb0d699
+
+== R2 ses-1 only ==
+H1  n=14  mean diff    76.561  95% [   41.375,   118.395]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 c95674c5660b2f26
+H2  n=14  mean diff    42.157  95% [   21.830,    65.897]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 e07da0726e3b8bef
+H3  n=14  mean diff    72.011  95% [   38.869,   111.596]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 64f346ac1a69b96e
+H4  n=13  mean diff  -426.549  95% [ -567.609,  -285.878]  does not clear the bar (lower bound vs 0.5)  persons up 0/13  data_sha256 626ae5bbaf550c5f
+H5  n=14  mean diff    39.257  95% [   12.269,    73.558]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 f2b1ab24986da759
+
+== R2 ses-2 only ==
+H1  n=13  mean diff    34.948  95% [   18.121,    53.010]  clears the bar (lower bound vs 0.5)  persons up 12/13  data_sha256 32c6d563d1dda4c8
+H2  n=13  mean diff    16.508  95% [    8.863,    24.432]  clears the bar (lower bound vs 0.5)  persons up 12/13  data_sha256 3a490d3ed2cf6acc
+H3  n=13  mean diff    32.912  95% [   16.921,    49.905]  clears the bar (lower bound vs 0.5)  persons up 12/13  data_sha256 a0e4a40a47dbd243
+H4  n=12  mean diff  -491.030  95% [ -643.850,  -351.527]  does not clear the bar (lower bound vs 0.5)  persons up 0/12  data_sha256 41ce9eebfa496f7f
+H5  n=13  mean diff    13.045  95% [    2.193,    25.630]  clears the bar (lower bound vs 0.5)  persons up 8/13  data_sha256 3428c06f2f5ef4cf
+
+== R3 leave one person out ==
+drop sub-00002
+H1  n=15  mean diff    52.613  95% [   34.825,    71.788]  clears the bar (lower bound vs 0.5)  persons up 15/15  data_sha256 28b2516f0812e7ee
+H2  n=15  mean diff    27.330  95% [   16.989,    38.513]  clears the bar (lower bound vs 0.5)  persons up 14/15  data_sha256 17aaa7ece51558d2
+H3  n=15  mean diff    49.539  95% [   32.743,    67.779]  clears the bar (lower bound vs 0.5)  persons up 15/15  data_sha256 08c95f6587fb7818
+H4  n=15  mean diff  -447.724  95% [ -556.315,  -345.953]  does not clear the bar (lower bound vs 0.5)  persons up 0/15  data_sha256 77c7a750b8bd7f69
+H5  n=15  mean diff    23.991  95% [   10.919,    39.653]  clears the bar (lower bound vs 0.5)  persons up 13/15  data_sha256 88fd73aedbb0d699
+
+drop sub-00003
+H1  n=14  mean diff    55.413  95% [   37.364,    75.156]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 c5c62269b8e4fd3d
+H2  n=14  mean diff    29.036  95% [   18.614,    40.635]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 863fe84110e6fde7
+H3  n=14  mean diff    52.171  95% [   35.164,    70.806]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 3ae924092e3aa207
+H4  n=14  mean diff  -450.520  95% [ -563.078,  -342.730]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 ea9e2eb6b4e88e65
+H5  n=14  mean diff    25.497  95% [   11.782,    42.681]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 139a794e4f22e75b
+
+drop sub-00006
+H1  n=14  mean diff    46.807  95% [   31.683,    62.874]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 c9c3c612a889ca09
+H2  n=14  mean diff    23.853  95% [   15.270,    33.026]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 772637cfaa5e3f92
+H3  n=14  mean diff    44.088  95% [   29.831,    59.334]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 bb2b681bf3378376
+H4  n=14  mean diff  -453.236  95% [ -565.204,  -346.518]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 5414065965263304
+H5  n=14  mean diff    18.156  95% [    8.767,    28.794]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 f42cf2b37a33f2f3
+
+drop sub-00014
+H1  n=14  mean diff    55.637  95% [   37.811,    74.739]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 75d2fbeb0e6a6658
+H2  n=14  mean diff    29.348  95% [   19.310,    40.146]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 e960cd7d8ca6b75b
+H3  n=14  mean diff    52.409  95% [   35.586,    70.428]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 28d553bd2159353b
+H4  n=14  mean diff  -444.500  95% [ -555.958,  -338.904]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 0e376d9a1dfb5eda
+H5  n=14  mean diff    25.924  95% [   12.500,    41.938]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 e6337caab4e90937
+
+drop sub-00029
+H1  n=14  mean diff    48.854  95% [   31.532,    67.212]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 92749f31935b1693
+H2  n=14  mean diff    25.761  95% [   15.455,    36.957]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 8fb73093fd98ed4f
+H3  n=14  mean diff    46.062  95% [   29.649,    63.613]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 ae514251140ff017
+H4  n=14  mean diff  -457.735  95% [ -567.837,  -352.026]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 de1c3bb42509426a
+H5  n=14  mean diff    24.895  95% [   11.046,    41.305]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 ce76f2753df4b341
+
+drop sub-00040
+H1  n=14  mean diff    54.003  95% [   35.043,    73.282]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 932cf9dc1e8b4007
+H2  n=14  mean diff    28.238  95% [   17.482,    39.538]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 d185446584854dc5
+H3  n=14  mean diff    50.819  95% [   32.990,    69.133]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 224d319d0a86fb3c
+H4  n=14  mean diff  -430.051  95% [ -538.698,  -330.382]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 88e948b0bcd24722
+H5  n=14  mean diff    25.492  95% [   11.867,    41.647]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 02ad80e9d8a2eded
+
+drop sub-00047
+H1  n=14  mean diff    55.539  95% [   37.509,    74.293]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 5ce77dd215f8f89f
+H2  n=14  mean diff    28.627  95% [   18.033,    39.731]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 a803cb12f573158c
+H3  n=14  mean diff    52.274  95% [   35.216,    70.045]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 553e8c9586f97ba6
+H4  n=14  mean diff  -427.330  95% [ -534.150,  -329.457]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 a2965c8656c3b6e0
+H5  n=14  mean diff    25.333  95% [   11.604,    41.492]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 edc82ea39175c14e
+
+drop sub-00053
+H1  n=14  mean diff    51.534  95% [   32.876,    71.316]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 b1d37da5fbf4c211
+H2  n=14  mean diff    28.212  95% [   17.384,    39.441]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 60faae341f199fd4
+H3  n=14  mean diff    48.548  95% [   31.008,    67.188]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 4943346166fadfec
+H4  n=14  mean diff  -420.903  95% [ -520.309,  -328.685]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 6c1ad861b2bfcd49
+H5  n=14  mean diff    23.115  95% [    9.451,    39.514]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 e09cba96cfb9d4f2
+
+drop sub-00056
+H1  n=14  mean diff    51.235  95% [   32.672,    70.936]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 6c23b881eee2e37c
+H2  n=14  mean diff    26.259  95% [   15.708,    37.495]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 a2382017db26ecb3
+H3  n=14  mean diff    48.205  95% [   30.728,    66.743]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 8cce763e82fbd72e
+H4  n=14  mean diff  -466.332  95% [ -573.388,  -362.168]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 18237c46fd21a4fa
+H5  n=14  mean diff    24.031  95% [   10.105,    40.257]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 e670de8e0b5aed99
+
+drop sub-00060
+H1  n=14  mean diff    52.993  95% [   33.916,    72.719]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 956072621288ddb1
+H2  n=14  mean diff    27.675  95% [   16.731,    39.133]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 3c26e6c092ed3d02
+H3  n=14  mean diff    50.170  95% [   32.252,    68.823]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 1be1adfe42575bd7
+H4  n=14  mean diff  -451.990  95% [ -566.505,  -342.907]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 9268ea143b47397c
+H5  n=14  mean diff    22.634  95% [    9.169,    38.744]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 728618062ce7fd14
+
+drop sub-00063
+H1  n=14  mean diff    51.801  95% [   32.954,    71.401]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 11fad8ecc8f607cb
+H2  n=14  mean diff    26.513  95% [   15.745,    37.966]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 78dc39e92ec0534a
+H3  n=14  mean diff    48.733  95% [   30.999,    67.249]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 1ab8952483862fb9
+H4  n=14  mean diff  -467.582  95% [ -573.200,  -367.730]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 169b7e8cf3a4a047
+H5  n=14  mean diff    24.413  95% [   10.232,    40.787]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 8057e6ba72657e67
+
+drop sub-00065
+H1  n=14  mean diff    55.774  95% [   38.100,    74.754]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 1695f3cf52fb8e40
+H2  n=14  mean diff    28.880  95% [   18.396,    40.002]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 16d5117687eca9d7
+H3  n=14  mean diff    52.520  95% [   35.880,    70.469]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 ea503ffae6d7d64e
+H4  n=14  mean diff  -450.176  95% [ -564.691,  -341.855]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 613fe5e3447aacab
+H5  n=14  mean diff    25.818  95% [   12.221,    41.692]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 08338c991d2f586d
+
+drop sub-00067
+H1  n=14  mean diff    52.592  95% [   33.913,    72.503]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 c3425ca9e80eb699
+H2  n=14  mean diff    27.199  95% [   16.364,    38.866]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 2fd8d0ec259649cb
+H3  n=14  mean diff    49.479  95% [   31.779,    68.259]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 a80c74e96b987f4c
+H4  n=14  mean diff  -459.687  95% [ -570.813,  -354.586]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 33270cf1b0fb824e
+H5  n=14  mean diff    25.138  95% [   11.162,    41.308]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 966e010359ffcb6f
+
+drop sub-00078
+H1  n=14  mean diff    49.809  95% [   32.099,    69.353]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 d37a166583241781
+H2  n=14  mean diff    25.311  95% [   15.257,    36.330]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 21aae8e291b72540
+H3  n=14  mean diff    46.721  95% [   30.103,    65.023]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 627ab200b4c76c72
+H4  n=14  mean diff  -442.225  95% [ -556.747,  -335.841]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 f61f37755fa4e9b4
+H5  n=14  mean diff    21.089  95% [    8.888,    36.783]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 26c7305e7a7d2aae
+
+drop sub-00086
+H1  n=14  mean diff    54.234  95% [   35.266,    74.511]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 de668a7c65fb5539
+H2  n=14  mean diff    27.835  95% [   16.809,    39.516]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 14ee1fa8092aa51b
+H3  n=14  mean diff    51.054  95% [   33.149,    70.132]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 d72759f57d9423b7
+H4  n=14  mean diff  -464.985  95% [ -574.307,  -361.391]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 843d02f889c544fd
+H5  n=14  mean diff    25.011  95% [   11.107,    41.459]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 e2230b58a7715837
+
+drop sub-00105
+H1  n=14  mean diff    52.966  95% [   33.871,    73.577]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 4a746572570737b2
+H2  n=14  mean diff    27.208  95% [   16.144,    39.080]  clears the bar (lower bound vs 0.5)  persons up 13/14  data_sha256 96fe8ef87290d029
+H3  n=14  mean diff    49.825  95% [   31.794,    69.238]  clears the bar (lower bound vs 0.5)  persons up 14/14  data_sha256 a34867a4962c7ae8
+H4  n=14  mean diff  -428.604  95% [ -536.411,  -327.289]  does not clear the bar (lower bound vs 0.5)  persons up 0/14  data_sha256 20ec45170a3cab97
+H5  n=14  mean diff    23.322  95% [    9.418,    40.227]  clears the bar (lower bound vs 0.5)  persons up 12/14  data_sha256 c1a6a23e9cc4348e
