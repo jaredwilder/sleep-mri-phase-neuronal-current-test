@@ -1,0 +1,39 @@
+{
+ "persons": 15,
+ "sleep_brain_phase_excess": {
+  "mean": 52.6,
+  "median": 47.7
+ },
+ "sleep_brain_mag_excess": {
+  "mean": 25.3,
+  "median": 23.7
+ },
+ "sleep_out_phase_excess": {
+  "mean": 3.1,
+  "median": 2.5
+ },
+ "sleep_brain_phase_S_median": {
+  "true": 123.9,
+  "shift_mean": 54.2,
+  "lag-4": 81.9
+ },
+ "wake_brain_phase_excess": {
+  "mean": 500.3,
+  "median": 435.3
+ },
+ "wake_brain_mag_excess": {
+  "mean": 318.1,
+  "median": 279.0
+ },
+ "wake_out_phase_excess": {
+  "mean": 46.1,
+  "median": 45.4
+ },
+ "wake_brain_phase_S_median": {
+  "true": 614.5,
+  "shift_mean": 130.3,
+  "lag-4": 323.3
+ },
+ "wake_over_sleep_phase_excess_ratio": 9.51,
+ "sleep_lag_share_of_true": 0.661
+}

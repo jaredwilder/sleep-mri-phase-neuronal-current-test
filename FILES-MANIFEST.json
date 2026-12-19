@@ -21,7 +21,7 @@
  },
  {
   "path": "README.md",
-  "sha256": "9b53034d2949cc932e3c83868502a9319cb5cc540a3ade287d5055fa30f2d9db"
+  "sha256": "ae1cdcba67ea8798badb85a1707e33bd958b1c8330fc4991148eb878a69addb2"
  },
  {
   "path": "audit/EXPLORE-MOTION.json",
@@ -34,6 +34,10 @@
  {
   "path": "audit/ROBUSTNESS.json",
   "sha256": "f0bfaa88637eadd98a5585906a75be0e3bb5f8ddbc1edcea56a44a9b93af052b"
+ },
+ {
+  "path": "audit/STAGE-SUMMARY.json",
+  "sha256": "1e5d9c2d8816e840492d4bc3579f253c256e9f13f85e2b7d8b734776e7426ee5"
  },
  {
   "path": "audit/c233_person_stats_all.csv",
@@ -84,6 +88,10 @@
   "sha256": "f213267abdc3f08708b4ed51b3b4bb1bcc73f27ea8427d361eef361b830e1f13"
  },
  {
+  "path": "code/stage_summary.py",
+  "sha256": "f9300d654df08b0e8f9118aebad8d93530664b9462cab5287271231a1a79b583"
+ },
+ {
   "path": "code/test_c233_adapter_schema.py",
   "sha256": "9ed230702c276b60937142f984d19260d2ca04b4837368e06cc6102bd45ad8e7"
  },
@@ -93,7 +101,7 @@
  },
  {
   "path": "frozen/REGISTRATION.json",
-  "sha256": "ef5d40b8c75f958249173002deed66d0f0c042062565b0415eac6d2b5e586426"
+  "sha256": "15934eaccba3891d12313d5e19bef0ca71c00b35f9cfd958cb13bc0f51cfef29"
  },
  {
   "path": "frozen/RUNS.json",
