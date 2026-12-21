@@ -4,24 +4,16 @@
   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
  },
  {
-  "path": ".github/workflows/adaptive-controller-ci.yml",
-  "sha256": "d5e85341a6217ab127b86489ee028d5f834ec0be9f2c327e8b133af541388c15"
- },
- {
-  "path": ".github/workflows/export-research-pdfs.yml",
-  "sha256": "06419129483f877cf4a0fb59767c5b1b77e963a64a7c85439250d0c204cff275"
- },
- {
   "path": "AUDIT-PLAN.md",
   "sha256": "26af0769b1752dc1b843783c8a7419ab52635219b0b5d4f300df6a70d44b1010"
  },
  {
   "path": "DATA-MANIFEST.json",
-  "sha256": "b6d049670859ba0a5fb429bbdd24dd4d394ef83d2d4c9498c67ae39806dacc04"
+  "sha256": "11f2a60bf9e74a3d634a9c00ed67f6a1a41ecaa040be28ae6eec67468fe3fa26"
  },
  {
   "path": "README.md",
-  "sha256": "ae1cdcba67ea8798badb85a1707e33bd958b1c8330fc4991148eb878a69addb2"
+  "sha256": "56465e55477b7660b974b8e334943934b24ea7b2fd74c730fefc3eeee7e57d63"
  },
  {
   "path": "audit/EXPLORE-MOTION.json",
@@ -70,10 +62,6 @@
  {
   "path": "code/phase_eeg_coupling.py",
   "sha256": "7cc3407683106c6c073996944a73f22eb51af60869cfa25cb73d28e8682dfcb4"
- },
- {
-  "path": "code/pulse.py",
-  "sha256": "c4920f8c04e10c4bc301dbfa7187266fca1558e61bf0b403a59e749630f05d90"
  },
  {
   "path": "code/replay_estimates.py",
@@ -1886,9 +1874,5 @@
  {
   "path": "oracle/evidence/neuronal-current-mri-phase-vault-20261219/frozen/runs/sub-00105_ses-2_task-sleep_acq-20170413T0535.json",
   "sha256": "a69aed7f133e7b6ba3a48f6eed6b4e25adb216ac91b3f67d01a4595500004c0e"
- },
- {
-  "path": "tools/export_human_docs_pdf.py",
-  "sha256": "d9c45b942d9d91213291fcc0583a0ee9a6fd3aeb945b2039f57c8b0fe31a4c4a"
  }
 ]

@@ -6,7 +6,8 @@ An independent, preregistered test of the conjecture
 
 Jared Wilder, 19 December 2026. Every number here was computed by a deterministic tool on public data, OpenNeuro
 ds005127 (NIH "sleep1", CC BY 4.0). The five registered tests were signed (Ed25519) by the OracleHope server on question
-[ask_b05da21ce474](https://oraclehope.com/question/ask_b05da21ce474).
+[ask_b05da21ce474](https://oraclehope.com/question/ask_b05da21ce474). The signed records are in this repository; the evidence on that
+page is open to approved researchers, and access is available on request.
 
 ## The result
 
@@ -158,5 +159,4 @@ the adapter's table hash and the registration hash.
 | `code/run_all.py`, `code/aggregate_persons.py` | all runs, then one row per person |
 | `code/c233_phase_coupling_adapter.py`, `code/c233_paired_adapter.py` | the server adapters (pairs frozen per hypothesis) and their tests |
 | `code/replay_estimates.py`, `code/robustness.py`, `code/stage_summary.py`, `code/explore_motion.py` | replay of the estimates, R1 to R4, sleep-vs-wake summary, the motion check |
-| `code/pulse.py` | progress readout used during the stream |
 | `AUDIT-PLAN.md` | the robustness plan, written before the full table existed |
